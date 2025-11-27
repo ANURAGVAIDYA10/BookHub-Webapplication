@@ -1,0 +1,75 @@
+/* Add these to your Home.css or Cart.css file */
+
+/* Style for the Quantity input section */
+.quantity-container {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  .quantity-container label {
+    font-size: 16px;
+    margin-right: 10px;
+  }
+  
+  .quantity-input {
+    width: 50px;
+    padding: 5px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+  }
+  
+  .quantity-input:focus {
+    outline: none;
+    border-color: #4CAF50;
+  }
+  
+  .quantity-container {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  /* Style for the Place Order button */
+  .place-order-btn {
+    background-color: #4CAF50;  /* Green */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .place-order-btn:hover {
+    background-color: #45a049;
+  }
+  
+  /* Style for the order placed message */
+  .order-message {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;
+    border-radius: 5px;
+  }
+  
+  /* Style for the cart total price */
+  .total-price {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  .search-btn:hover{
+    background-color: #45a049;
+  
+  }
+  

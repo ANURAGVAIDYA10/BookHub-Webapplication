@@ -1,0 +1,97 @@
+/* .body{
+    display: flex;
+    justify-content: center;
+    padding: 10px auto;
+}
+
+
+.div1{
+    height: 200px;
+   
+    /* border: 2px solid black; 
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    
+}
+ .div2{
+    border: 1px solid;
+    height: 200px;
+    width: 400px; 
+    padding-top: 20px;  
+}  */
+
+/* Style for the main book container */
+.div1 {
+    display: flex;
+    flex-wrap: wrap; /* Allows items to wrap to the next row */
+    justify-content: center;
+    gap: 20px; /* Space between books */
+    padding: 20px;
+}
+
+/* Style for each book box */
+.div2 {
+    width: 22%; /* Make sure 4 books fit in a row */
+    min-width: 200px;
+    border: 2px solid #3498db;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+/* Hover effect */
+.div2:hover {
+    transform: scale(1.05);
+    box-shadow: 6px 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Ensure book details are properly spaced */
+.div2 br {
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Book name styling */
+.div2:first-child {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #333;
+}
+
+/* Link styling */
+.div2 a {
+    text-decoration: none;
+    color: white;
+    background-color: #3498db;
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+/* Hover effect on links */
+.div2 a:hover {
+    background-color: #2980b9;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+    .div2 {
+        width: 45%; /* 2 books per row on medium screens */
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .div2 {
+        width: 90%; /* 1 book per row on small screens */
+    }
+}
+  
+  
+

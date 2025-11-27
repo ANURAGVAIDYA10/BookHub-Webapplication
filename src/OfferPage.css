@@ -1,0 +1,56 @@
+/* Offer.css */
+
+.offers-page {
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    background-color: #f5f5f5;
+    padding: 40px;
+    margin: 0;
+  }
+  
+  .offers-page h1 {
+    font-size: 2.5rem;
+    color: #ff6347; 
+    margin-bottom: 20px;
+  }
+  
+  .offers-page h2 {
+    font-size: 3rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    background-image: linear-gradient(to right, #f44336, #ffeb3b, #4caf50, #2196f3, #9c27b0);
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    margin: 20px 0;
+  }
+  
+  .offers-page h3 {
+    font-size: 2rem;
+    color: #2196f3;
+    margin: 20px 0;
+  }
+  
+  .offers-page p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  .offers-page a {
+    font-size: 1.5rem;
+    color: #2196f3;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: 2px solid #2196f3;
+    transition: all 0.3s ease;
+  }
+  
+  .offers-page a:hover {
+    background-color: #2196f3;
+    color: white;
+    border-color: #2196f3;
+  }
+ 
+  
